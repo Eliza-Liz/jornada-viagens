@@ -3,3 +3,33 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+header{
+    background-color: #000000;
+    height: 138px;
+    width: 100px;
+}
+
+header img{
+    margin: 37px 0px 37px 120px;
+}
+
+header div{
+    text-decoration: none;
+    font-size: 24px;
+    color: #FFFFFF;
+    display: inline-block;
+    gap: 40px;
+    margin: 54.5px 0px 54.5px 473px;
+}
+
+main{
+    background-image: "img/maldivas.png";
+    background-repeat: no-repeat;
+    display: block;
+}
+
+.primario{
+    text-align: center;
+}
+
