@@ -5,11 +5,11 @@ header{
     justify-content: space-between;
     align-items: flex-start;
     padding: 37px 48px;
+    position: relative;
 }
 
 .logo{
     display: inline-block;
-    text-decoration: none;
     width: 68px;
     height: 64px;
 }
@@ -20,4 +20,23 @@ header{
 
 nav{
     display: none;
+}
+
+input[type = "checkbox"]:checked ~ nav{
+    display: block;
+    position: absolute;
+    top: 99%;
+    left: 0;
+    width: 100%;
+    background-color: var(--cor-preto);
+}
+
+.list-link{
+    list-style: none;
+}
+
+.list-link li a{
+    color: var(--cor-branco);
+    text-decoration: none;
+    margin-left: 48px;
 }

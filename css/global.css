@@ -25,3 +25,7 @@
     --fontes-quinhentos: 500;
     --fontes-quatrocentos: 400;
 }
+
+body{
+    font-family: "Montserrat";
+}
