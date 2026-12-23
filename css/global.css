@@ -1,0 +1,27 @@
+@font-face{
+    font-family: "Montserrat";
+    src: url(../fontes/Montserrat-VariableFont_wght.ttf);
+    font-style: normal;
+    font-display: swap;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --cor-vermelho-escuro: #8F0101;
+    --cor-vermelho-claro: #B81515;
+    --cor-preto:#000000;
+    --cor-preto-claro: #222222;
+    --cor-cinza: #8C8C8C;
+    --cor-cinza-claro: #D9D9D9;
+    --cor-cinza-claro-claro: #F5F5F5;
+    --cor-branco: #FFFFFF;
+
+    --fontes-setessentos: 700;
+    --fontes-quinhentos: 500;
+    --fontes-quatrocentos: 400;
+}

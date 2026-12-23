@@ -1,0 +1,23 @@
+header{
+    background-color: var(--cor-preto);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 37px 48px;
+}
+
+.logo{
+    display: inline-block;
+    text-decoration: none;
+    width: 68px;
+    height: 64px;
+}
+
+.nav-menu{
+    margin-top: 24px;
+}
+
+nav{
+    display: none;
+}
